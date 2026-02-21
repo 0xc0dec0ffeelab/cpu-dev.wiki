@@ -5,6 +5,8 @@
 - 自建 risc v cpu
 - 自建 os 在 risc v cpu 上面跑
 
+
 ## 參考專案
+[TangPrimer-25K-example](https://github.com/sipeed/TangPrimer-25K-example) \
 [tang-nano-20k--riscv](https://github.com/calint/tang-nano-20k--riscv) \
 [riscv_cpu](https://github.com/flavian112/riscv_cpu)
