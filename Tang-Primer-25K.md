@@ -2,6 +2,7 @@
 - [Tang Primer 25K](https://wiki.sipeed.com/hardware/en/tang/tang-primer-25k/primer-25k.html)
 
 ## 目標
+- 利用 Icarus Verilog + GTKWave 模擬
 - 自建 risc v cpu
 - 自建 os 在 risc v cpu 上面跑
 
