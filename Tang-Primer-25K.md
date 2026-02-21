@@ -1,9 +1,10 @@
 ## 設備
-- Tang Primer 25K
+- [Tang Primer 25K](https://wiki.sipeed.com/hardware/en/tang/tang-primer-25k/primer-25k.html)
 
 ## 目標
 - 自建 risc v cpu
 - 自建 os 在 risc v cpu 上面跑
 
 ## 參考專案
-[tang-nano-20k--riscv](https://github.com/calint/tang-nano-20k--riscv)
+[tang-nano-20k--riscv](https://github.com/calint/tang-nano-20k--riscv) \
+[riscv_cpu](https://github.com/flavian112/riscv_cpu)
